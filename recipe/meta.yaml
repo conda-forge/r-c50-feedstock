@@ -3,7 +3,7 @@
 
 package:
   name: r-c50
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 733382000499f4e5b9c5df2b97aead9ee8bc7f2cdb092aa8584879a9504416ed
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
